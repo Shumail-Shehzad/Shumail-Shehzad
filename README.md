@@ -58,7 +58,7 @@ An iOS application for managing daily expenses and tracking personal spending.
 - Light and dark mode
 - Unit testing with XCTest
 
-[View Repository](https://github.com/Shumail-Shehzad/ExpenseTracker)
+[View Repository](https://github.com/Shumail-Shehzad/ExpenseTracker-Clean)
 
 ### 3. WeatherApp
 
@@ -71,7 +71,7 @@ An iOS weather application powered by the Open-Meteo API.
 - URLSession networking
 - Error handling
 
-[View Repository](https://github.com/Shumail-Shehzad/WeatherApp)
+[View Repository](https://github.com/Shumail-Shehzad/WeatherApp-Clean)
 
 ### 4. TaskManager
 
@@ -83,7 +83,7 @@ A personal productivity application for organizing daily tasks.
 - Local storage using UserDefaults
 - MVC architecture
 
-[View Repository](https://github.com/Shumail-Shehzad/TaskManager)
+[View Repository](https://github.com/Shumail-Shehzad/TaskManager-Clean)
 
 ## Services
 
