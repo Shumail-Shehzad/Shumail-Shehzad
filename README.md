@@ -1,16 +1,14 @@
- # Hi, I'm Shumail Shehzad 👋
+# Hi, I'm Shumail Shehzad 👋
 
 ### Junior iOS Developer | Swift & UIKit
 
-I'm an iOS developer from Pakistan, passionate about building practical, secure, and user-friendly mobile applications.
-
-I'm continuously improving my iOS development skills through hands-on projects and practical learning.
+I'm a junior native iOS developer and software engineering student from Pakistan. I build practical, user-friendly iPhone apps with Swift and UIKit, and improve my skills through hands-on development and testing.
 
 ## About Me
 
 - 🎓 Final Year Project: iEvidence
 - 📱 Native iOS application development
-- 🌱 Currently learning XCUITest and automated UI testing
+- 🌱 Practicing XCTest unit testing and XCUITest UI testing
 - 💼 Open to remote junior iOS development and freelance opportunities
 
 ## Technical Skills
@@ -24,7 +22,8 @@ I'm continuously improving my iOS development skills through hands-on projects a
 | Networking | REST APIs, URLSession, Codable, JSON |
 | Security | AES-GCM, SHA-256, Biometric Authentication |
 | Apple Frameworks | CoreLocation, MapKit, AVFoundation, QuickLook |
-| Testing | XCTest, XCUITest (Learning) |
+| Testing | XCTest, XCUITest, Xcode debugging |
+| Backend (learning with guidance) | FastAPI, PostgreSQL |
 | Development Tools | Xcode, Git, GitHub |
 
 ## Featured Projects
@@ -42,7 +41,7 @@ My Final Year Project focused on secure digital evidence collection, management,
 - Chain of custody tracking
 - PDF report generation
 
-Backend integration, AI analysis, and blockchain verification are planned components of the complete system.
+Local evidence management and verification are implemented. A FastAPI and PostgreSQL backend has been developed with guidance and verified locally. Connecting the iOS app to the backend, AI analysis, and blockchain verification remain in development.
 
 [View Repository](https://github.com/Shumail-Shehzad/IEvidence)
 
@@ -56,7 +55,7 @@ An iOS application for managing daily expenses and tracking personal spending.
 - Monthly expense summaries
 - Core Data storage
 - Light and dark mode
-- Unit testing with XCTest
+- XCTest unit tests and XCUITest UI tests (9 unit tests and 7 UI tests passed during local verification)
 
 [View Repository](https://github.com/Shumail-Shehzad/ExpenseTracker-Clean)
 
@@ -92,7 +91,7 @@ A personal productivity application for organizing daily tasks.
 - Auto Layout and UI implementation
 - REST API integration
 - Core Data integration
-- Basic iOS bug fixing
+- iOS bug fixing and basic app testing
 
 ## Connect With Me
 
