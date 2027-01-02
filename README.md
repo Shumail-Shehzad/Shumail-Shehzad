@@ -1,8 +1,8 @@
 # Hi, I'm Shumail Shehzad 👋
 
-**Junior iOS Developer | Swift · UIKit · Core Data · REST APIs**
+**iOS Developer | Swift · UIKit · Core Data · REST APIs · XCTest · XCUITest**
 
-I'm a BS Software Engineering student at The Islamia University of Bahawalpur (2023–2027), building native iPhone apps and learning through hands-on development, debugging and testing. I'm open to remote junior iOS roles, internships and freelance work.
+I build native iOS applications with a focus on clean interfaces, reliable functionality and maintainable code. My software engineering studies at The Islamia University of Bahawalpur and hands-on projects have strengthened my approach to development, debugging and testing.
 
 ## iOS portfolio
 
@@ -26,8 +26,6 @@ The iEvidence public repository showcases the standalone iOS app. AI analysis an
 | Apple frameworks | CoreLocation, MapKit, AVFoundation, QuickLook |
 | QA | XCTest, XCUITest, debugging |
 | Tools | Git, GitHub |
-
-**Currently learning:** Agile and Jira, SQL databases, Firebase and multipart file uploads.
 
 ## Let's connect
 
